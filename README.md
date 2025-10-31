@@ -15,6 +15,7 @@
 
 ## 📋 Table of Contents
 
+- [🤝 Certification & Pitch Deck](#-hedera-certification)
 - [🎯 Problem Statement](#-problem-statement)
 - [💡 Solution Overview](#-solution-overview)
 - [🏗️ Architecture](#️-architecture)
@@ -30,6 +31,11 @@
 - [🚀 Getting Started](#-getting-started)
 
 ---
+
+## 🤝 Hedera Certification
+
+- **Hedera Certification**: [https://certs.hashgraphdev.com/998c2bed-b039-4973-822e-f6a0766add81.pdf](https://certs.hashgraphdev.com/998c2bed-b039-4973-822e-f6a0766add81.pdf)
+- **Pitch Deck**: [https://www.figma.com/slides/0g7KOdtDuUMuTe3jw8WWxg/pitchdeckaiden?node-id=8-605&t=sYECvVBdriV37eYU-1](https://www.figma.com/slides/0g7KOdtDuUMuTe3jw8WWxg/pitchdeckaiden?node-id=8-605&t=sYECvVBdriV37eYU-1)
 
 ## 🎯 Problem Statement
 
